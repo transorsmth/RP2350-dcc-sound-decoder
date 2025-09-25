@@ -1,0 +1,10 @@
+Default	True	0.5	3
+AUX Outputs	True	2.0	3
+CPU Power	True	2.0	3
+CPU Regulator	True	2.0	3
+GPIO Outputs	True	2.0	3
+Low sensitivity signal	True	2.0	3
+Sensitive Signal	True	2.0	3
+Speaker Output	True	2.0	3
+Speaker Power	True	2.0	3
+False	True	False

@@ -1,0 +1,53 @@
+# IDE Configurations
+.vscode
+.idea
+
+# Doxygen generated files
+docs/doxygen/build
+
+# Sphinx generated files
+docs/sphinx/build
+
+# Build folders
+build
+cmake-build-debug
+cmake-build-release
+
+# KiCad ignored files
+KiCad/RP2040-Decoder-backups
+KiCad/*.bak
+KiCad/fp-info-cache
+KiCad/_autosave-*
+KiCad/*.kicad_prl
+KiCad/RP2350-dcc-sound-decoder-backups/
+KiCad/*/*.bak
+KiCad/*/fp-info-cache
+KiCad/*/_autosave-*
+KiCad/*/*.kicad_prl
+KiCad/*.kicad_sch-bak
+KiCad/*.kicad_pcb-bak
+KiCad/*.kicad_pcb.lck
+KiCad/*/production
+KiCad/*/fabrication-toolkit-options.json
+KiCad/*/output
+KiCad/production/
+Kicad/\#auto_saved_files\#
+# Temporary files
+scripts/temp
+# Temporary files
+*.000
+*.bak
+*.bck
+*.kicad_pcb-bak
+*.kicad_sch-bak
+*.kicad_prl
+*.sch-bak
+*~
+_autosave-*
+*.tmp
+*-save.pro
+*-save.kicad_pcb
+fp-info-cache
+/build
+
+*auto_saved_files*
